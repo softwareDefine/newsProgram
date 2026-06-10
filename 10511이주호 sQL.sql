@@ -1,0 +1,17 @@
+show databases;
+use news;
+SET char SET utf8mb4;
+create table `ytn`(`pr`int(10),`title`char(255),`link`char(255),PRIMARY KEY (`pr`))DEFAULT CHARSET=utf8mb4;
+alter table `ytn` DEFAULT CHARSET=utf8mb4;
+select pr from `ytn`;
+desc ytn;
+#set character set "utf8mb4";
+#alter table `ytn` default character set utf8mb4;
+DELETE FROM `ytn` WHERE pr=2;
+select * from `ytn`;
+select count(*) from `ytn`;
+create table `weather`(`pr` int(10),`time`int(12),`weather`char(255),primary key (`pr`))default charset=utf8mb4;
+use `news`;
+desc weather;
+select count(*) from `weather`;
+select * from `weather`;
